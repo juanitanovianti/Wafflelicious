@@ -34,7 +34,6 @@ def login() -> dict | None:
     cetak_error("Username atau password salah.")
     return None
 
-
 def register_user() -> bool:
     users = load_json(USERS_FILE)
     cetak_header("REGISTRASI PELANGGAN WAFFLELICIOUS")

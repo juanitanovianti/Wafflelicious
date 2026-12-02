@@ -25,5 +25,6 @@ def jalankan_menu_user(user: dict) -> None:
             pause()
             break
 
+        clear_screen()
         aksi[pilihan]()
         pause()

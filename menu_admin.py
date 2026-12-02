@@ -48,6 +48,7 @@ def sub_menu_waffle() -> None:
         if pilihan is None or pilihan == "kembali":
             break
 
+        clear_screen()
         aksi_menu[pilihan]()
         pause()
 
@@ -78,6 +79,7 @@ def sub_menu_struk_transaksi(user: dict) -> None:
         if pilihan is None or pilihan == "kembali":
             break
 
+        clear_screen()
         aksi_trx[pilihan]()
         pause()
 
