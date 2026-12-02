@@ -1,6 +1,62 @@
 [
     {
+        "username": "admin",
+        "password": "123",
+        "nama": "Admin Waffle",
+        "role": "admin"
+    },
+    {
+        "username": "budi",
+        "password": "123",
+        "nama": "Budi Santoso",
+        "role": "user"
+    },
+    {
+        "username": "sari",
+        "password": "123",
+        "nama": "Sari Wulandari",
+        "role": "user"
+    },
+    {
+        "username": "lngshot",
+        "password": "lngshot",
+        "nama": "Woojin",
+        "role": "user"
+    },
+    {
+        "username": "jiwoo",
+        "password": "jiucantik",
+        "nama": "Jiwoo",
+        "role": "user"
+    },
+    {
         "username": "woojin",
-        "password": "lngshot"
+        "password": "lngshot",
+        "nama": "Jung Woojin",
+        "role": "user"
+    },
+    {
+        "username": "stella",
+        "password": "StellaJeruk",
+        "nama": "Kim Dahyun",
+        "role": "user"
+    },
+    {
+        "username": "carmen",
+        "password": "hatuha",
+        "nama": "Jung Woojin",
+        "role": "user"
+    },
+    {
+        "username": "lemenka",
+        "password": "hatuha",
+        "nama": "Carmenita",
+        "role": "user"
+    },
+    {
+        "username": "ryul",
+        "password": "lngshot",
+        "nama": "Kim Ryul",
+        "role": "user"
     }
 ]

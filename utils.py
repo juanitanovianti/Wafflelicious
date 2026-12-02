@@ -6,11 +6,10 @@ from colored import Fore, Style
 from prettytable import PrettyTable
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(BASE_DIR, "data")
 
-USERS_FILE = os.path.join(DATA_DIR, "users.json")
-MENU_FILE = os.path.join(DATA_DIR, "menu_waffle.json")
-TRANSAKSI_FILE = os.path.join(DATA_DIR, "transaksi.json")
+USERS_FILE = os.path.join(BASE_DIR, "users.json")
+MENU_FILE = os.path.join(BASE_DIR, "menu_waffle.json")
+TRANSAKSI_FILE = os.path.join(BASE_DIR, "transaksi.json")
 
 KATEGORI_WAFFLE: tuple[str, ...] = ("Original", "Sweet", "Savory")
 ATURAN_DISKON: tuple[tuple[int, int], ...] = ((75000, 10), (50000, 5))
@@ -74,13 +73,15 @@ def load_json(filepath: str) -> list[dict]:
     try:
         with open(filepath, "r", encoding="utf-8") as f:
             data = json.load(f)
-            return data if isinstance(data, list) else []
+        return data if isinstance(data, list) else []
     except (FileNotFoundError, json.JSONDecodeError, OSError):
         return []
 
 def save_json(filepath: str, data: list[dict]) -> bool:
     try:
-        os.makedirs(os.path.dirname(filepath), exist_ok=True)
+        parent_dir = os.path.dirname(filepath)
+        if parent_dir:
+            os.makedirs(parent_dir, exist_ok=True)
         with open(filepath, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=4, ensure_ascii=False)
         return True
@@ -89,7 +90,6 @@ def save_json(filepath: str, data: list[dict]) -> bool:
         return False
 
 def ensure_data_files() -> None:
-    os.makedirs(DATA_DIR, exist_ok=True)
     for filepath, initial_data in DEFAULT_DATA.items():
         if not os.path.exists(filepath):
             save_json(filepath, initial_data)
