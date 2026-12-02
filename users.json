@@ -6,18 +6,6 @@
         "role": "admin"
     },
     {
-        "username": "budi",
-        "password": "123",
-        "nama": "Budi Santoso",
-        "role": "user"
-    },
-    {
-        "username": "sari",
-        "password": "123",
-        "nama": "Sari Wulandari",
-        "role": "user"
-    },
-    {
         "username": "lngshot",
         "password": "lngshot",
         "nama": "Woojin",
@@ -39,12 +27,6 @@
         "username": "stella",
         "password": "StellaJeruk",
         "nama": "Kim Dahyun",
-        "role": "user"
-    },
-    {
-        "username": "carmen",
-        "password": "hatuha",
-        "nama": "Jung Woojin",
         "role": "user"
     },
     {
