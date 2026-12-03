@@ -4,8 +4,8 @@
         "nama": "Classic Crispy Waffle",
         "kategori": "Original",
         "harga": 15000,
-        "stok": 15,
-        "terjual": 20
+        "stok": 18,
+        "terjual": 17
     },
     {
         "kode": "WF02",
@@ -20,7 +20,7 @@
         "nama": "Matcha White Choco",
         "kategori": "Sweet",
         "harga": 24000,
-        "stok": 5,
+        "stok": 15,
         "terjual": 14
     },
     {
@@ -35,7 +35,7 @@
         "kode": "WF05",
         "nama": "Dubai Crunchy",
         "kategori": "Sweet",
-        "harga": 25000,
+        "harga": 30000,
         "stok": 10,
         "terjual": 5
     }

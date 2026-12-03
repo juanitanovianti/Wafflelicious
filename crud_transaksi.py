@@ -174,7 +174,6 @@ def buat_pesanan(user: dict) -> None:
         cetak_sukses("Transaksi berhasil!")
         cetak_struk(trx_baru)
 
-
 def tampilkan_daftar_struk(daftar_trx: list[dict] | None = None, judul: str = "DAFTAR STRUK WAFFLELICIOUS") -> None:
     sumber = load_json(TRANSAKSI_FILE) if daftar_trx is None else daftar_trx
     cetak_header(judul)
@@ -237,10 +236,8 @@ def urutkan_transaksi() -> None:
 
     tampilkan_daftar_struk(urutkan_data(sumber, kriteria, arah == "desc"), judul=f"Struk Terurut ({kriteria.upper()})")
 
-
 def hapus_transaksi_admin() -> None:
     data_trx = load_json(TRANSAKSI_FILE)
-    data_menu = load_json(MENU_FILE)
     if not data_trx:
         print()
         cetak_error("Belum ada data transaksi.")
@@ -256,20 +253,13 @@ def hapus_transaksi_admin() -> None:
         cetak_error(f"Struk '{no_struk.upper()}' tidak ditemukan.")
         return
 
-    if ask_select(f"Hapus struk {target['no_struk']} & pulihkan stok?", [("Batal", "no"), ("Ya, Hapus", "yes")]) != "yes":
+    if ask_select(f"Yakin ingin menghapus struk {target['no_struk']}?", [("Batal", "no"), ("Ya, Hapus", "yes")]) != "yes":
         cetak_info("Penghapusan struk dibatalkan.")
         return
 
-    for it in target["items"]:
-        for m in data_menu:
-            if m["kode"] == it["kode"]:
-                m["stok"] += it["jumlah"]
-                m["terjual"] = max(0, m["terjual"] - it["jumlah"])
-
     sisa = [t for t in data_trx if t["no_struk"].upper() != no_struk.upper()]
-    if save_json(MENU_FILE, data_menu) and save_json(TRANSAKSI_FILE, sisa):
-        cetak_sukses(f"Struk {target['no_struk']} dihapus dan stok dipulihkan.")
-
+    if save_json(TRANSAKSI_FILE, sisa):
+        cetak_sukses(f"Struk {target['no_struk']} berhasil dihapus.")
 
 def laporan_ringkasan_transaksi() -> None:
     sumber = load_json(TRANSAKSI_FILE)

@@ -47,53 +47,6 @@
         "kembalian": 0
     },
     {
-        "no_struk": "TRX-20261201-0004",
-        "tanggal": "2026-12-01 11:49:58",
-        "username": "admin",
-        "nama_pelanggan": "Jiucarmen",
-        "items": [
-            {
-                "kode": "WF01",
-                "nama": "Classic Crispy Waffle",
-                "harga": 15000,
-                "jumlah": 5,
-                "subtotal": 75000
-            }
-        ],
-        "subtotal_kotor": 75000,
-        "diskon": 7500,
-        "total_bayar": 67500,
-        "uang_bayar": 70000,
-        "kembalian": 2500
-    },
-    {
-        "no_struk": "TRX-20261201-0004",
-        "tanggal": "2026-12-01 12:41:22",
-        "username": "woojin",
-        "nama_pelanggan": "Jung Woojin",
-        "items": [
-            {
-                "kode": "WF01",
-                "nama": "Classic Crispy Waffle",
-                "harga": 15000,
-                "jumlah": 2,
-                "subtotal": 30000
-            },
-            {
-                "kode": "WF04",
-                "nama": "Smoky Beef & Cheese",
-                "harga": 26000,
-                "jumlah": 2,
-                "subtotal": 52000
-            }
-        ],
-        "subtotal_kotor": 82000,
-        "diskon": 8200,
-        "total_bayar": 73800,
-        "uang_bayar": 75000,
-        "kembalian": 1200
-    },
-    {
         "no_struk": "TRX-20261201-0005",
         "tanggal": "2026-12-01 12:44:40",
         "username": "stella",
@@ -179,25 +132,5 @@
         "total_bayar": 139500,
         "uang_bayar": 140000,
         "kembalian": 500
-    },
-    {
-        "no_struk": "TRX-20261201-0009",
-        "tanggal": "2026-12-01 15:40:59",
-        "username": "woojin",
-        "nama_pelanggan": "Jung Woojin",
-        "items": [
-            {
-                "kode": "WF01",
-                "nama": "Classic Crispy Waffle",
-                "harga": 15000,
-                "jumlah": 3,
-                "subtotal": 45000
-            }
-        ],
-        "subtotal_kotor": 45000,
-        "diskon": 0,
-        "total_bayar": 45000,
-        "uang_bayar": 45000,
-        "kembalian": 0
     }
 ]
