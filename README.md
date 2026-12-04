@@ -1,4 +1,4 @@
-# 🧇 WAFFLELICIOUS - Sistem Kasir & Manajemen Toko Waffle (CLI)
+# 🧇 WAFFLELICIOUS - Sistem Kasir & Manajemen Toko Waffle
 
 **WAFFLELICIOUS** adalah aplikasi Point of Sale (POS) dan manajemen inventaris berbasis *Command Line Interface* (CLI) yang dibangun menggunakan Python. Aplikasi ini dirancang untuk memudahkan pengelolaan katalog menu waffle, pencatatan transaksi penjualan, perhitungan diskon otomatis, serta pencetakan struk belanja secara interaktif di terminal.
 
