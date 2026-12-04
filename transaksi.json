@@ -105,32 +105,5 @@
         "total_bayar": 108000,
         "uang_bayar": 110000,
         "kembalian": 2000
-    },
-    {
-        "no_struk": "TRX-20261201-0008",
-        "tanggal": "2026-12-01 15:40:25",
-        "username": "woojin",
-        "nama_pelanggan": "Jung Woojin",
-        "items": [
-            {
-                "kode": "WF05",
-                "nama": "Dubai Crunchy",
-                "harga": 25000,
-                "jumlah": 5,
-                "subtotal": 125000
-            },
-            {
-                "kode": "WF01",
-                "nama": "Classic Crispy Waffle",
-                "harga": 15000,
-                "jumlah": 2,
-                "subtotal": 30000
-            }
-        ],
-        "subtotal_kotor": 155000,
-        "diskon": 15500,
-        "total_bayar": 139500,
-        "uang_bayar": 140000,
-        "kembalian": 500
     }
 ]
